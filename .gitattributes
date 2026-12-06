@@ -1,0 +1,2 @@
+# Store every file byte-for-byte, exactly as tested (the exported files use CRLF line endings).
+* -text

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>সহযাত্রী · Shohojatri — UI prototype</title>
+<link rel="icon" type="image/png" href="assets/shohojatri-mark.png">
+<link rel="stylesheet" href="_ds/shohojatri-design-system-1ff839c9-37f7-4be6-ab24-ae23418ae5ef/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/shohojatri-design-system-1ff839c9-37f7-4be6-ab24-ae23418ae5ef/tokens/colors.css">
+<link rel="stylesheet" href="_ds/shohojatri-design-system-1ff839c9-37f7-4be6-ab24-ae23418ae5ef/tokens/typography.css">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: var(--font-body, 'Hind Siliguri', system-ui, sans-serif); background: var(--surface-page, #F6F9FC); color: var(--text-1, #17324D); line-height: 1.6; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+  header img { width: 56px; height: 56px; }
+  h1 { font-family: var(--font-display, 'Baloo Da 2', system-ui, sans-serif); font-size: 30px; line-height: 1.2; color: var(--sj-navy, #004E8B); }
+  .sub { color: var(--text-2, #4A6177); }
+  .hero { display: block; padding: 24px; border-radius: 20px; text-decoration: none; color: #fff; margin: 8px 0 32px;
+          background: linear-gradient(120deg, var(--sj-navy, #004E8B), var(--sj-blue, #1586BC) 55%, var(--sj-teal, #03B4BA)); }
+  .hero b { display: block; font-family: var(--font-display, 'Baloo Da 2', sans-serif); font-size: 22px; }
+  .hero span { opacity: .92; }
+  h2 { font-size: 18px; margin: 0 0 12px; color: var(--sj-navy, #004E8B); }
+  ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+  li a { display: block; padding: 14px 16px; border-radius: 14px; background: #fff; border: 1px solid rgba(0, 78, 139, .12);
+         text-decoration: none; color: inherit; }
+  li a:hover, .hero:hover { box-shadow: 0 4px 14px rgba(0, 78, 139, .14); }
+  li small { display: block; color: var(--text-2, #4A6177); }
+  footer { margin-top: 36px; font-size: 14px; color: var(--text-2, #4A6177); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="assets/shohojatri-mark.png" alt="">
+    <div>
+      <h1>সহযাত্রী · Shohojatri</h1>
+      <div class="sub">ক্লিকযোগ্য UI প্রোটোটাইপ · Clickable UI prototype</div>
+    </div>
+  </header>
+
+  <a class="hero" href="Prototype%20(standalone).html">
+    <b>প্রোটোটাইপ খুলুন · Open the prototype</b>
+    <span>স্ক্রিনিং, সহযাত্রী প্রোফাইল, AI সহকারী, শিক্ষক ও বিশেষজ্ঞের ড্যাশবোর্ড — ফোনের মাপে।<br>
+    Screening, companion profile, AI assistant, teacher and specialist dashboards — phone-sized, tap to move between screens.</span>
+  </a>
+
+  <h2>সব স্ক্রিন এক পাতায় · All screens by area</h2>
+  <ul>
+    <li><a href="Onboarding%20Screens.html">অনবোর্ডিং<small>Onboarding · sign up, log in</small></a></li>
+    <li><a href="Screening%20Flow.html">স্ক্রিনিং<small>Screening flow · questions, camera games</small></a></li>
+    <li><a href="Results.html">ফলাফল<small>Results · share, nearby specialists</small></a></li>
+    <li><a href="Parent%20Report.html">অভিভাবকের রিপোর্ট<small>Parent report (A4)</small></a></li>
+    <li><a href="Doctor%20Report.html">ডাক্তারের রিপোর্ট<small>Clinician report (A4)</small></a></li>
+    <li><a href="Companion.html">সহযাত্রী<small>Companion · profile, logs, dashboard</small></a></li>
+    <li><a href="Assistant%20Chat.html">AI সহকারী<small>Assistant chat</small></a></li>
+    <li><a href="States.html">অবস্থা<small>Empty, loading and error states</small></a></li>
+  </ul>
+
+  <footer>নমুনা তথ্য দিয়ে তৈরি ডিজাইন প্রোটোটাইপ — এটি কোনো রোগনির্ণয় করে না।<br>
+  A design prototype with sample data only. It does not screen or diagnose anyone.</footer>
+</main>
+</body>
+</html>
