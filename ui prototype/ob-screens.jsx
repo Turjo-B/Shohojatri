@@ -38,7 +38,7 @@ function Phone({initialLang,children}){
 function StatusBar(){return <div style={{height:44,flex:'none',display:'flex',alignItems:'center',justifyContent:'space-between',padding:'0 28px',font:'600 15px var(--font-body)',color:'var(--text-1)',position:'relative',zIndex:1}}><span>9:41</span><span style={{display:'flex',gap:6}}><Icon name="signal" size={16}/><Icon name="wifi" size={16}/><Icon name="battery-full" size={16}/></span></div>;}
 function Header({lang,setLang,t,back}){
   return <header style={{flex:'none',display:'flex',alignItems:'center',justifyContent:'space-between',padding:'4px 16px 8px',minHeight:56}}>
-    {back?<IconButton icon="arrow-left" label={t.back}/>:<img src={lang==='en'?'assets/shohojatri-wordmark-en.png':'assets/shohojatri-wordmark-bn.png'} alt={lang==='en'?'Shohojatri':'সহযাত্রী'} style={{height:34,display:'block',marginLeft:4}}/>}
+    {back?<IconButton icon="arrow-left" label={t.back}/>:<img src={lang==='en'?'../assets/shohojatri-wordmark-en.png':'../assets/shohojatri-wordmark-bn.png'} alt={lang==='en'?'Shohojatri':'সহযাত্রী'} style={{height:34,display:'block',marginLeft:4}}/>}
     <LanguageToggle value={lang} onChange={setLang}/>
   </header>;
 }
@@ -53,7 +53,7 @@ function Splash({lang,setLang,t}){
     <StatusBar/>
     <div style={{display:'flex',justifyContent:'flex-end',padding:'4px 16px'}}><LanguageToggle value={lang} onChange={setLang}/></div>
     <div style={{flex:1,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',padding:'0 32px',textAlign:'center',gap:24}}>
-      <img src={lang==='en'?'assets/shohojatri-logo-en.png':'assets/shohojatri-logo.png'} alt={lang==='en'?'Shohojatri':'সহযাত্রী'} style={{width:230,display:'block'}}/>
+      <img src={lang==='en'?'../assets/shohojatri-logo-en.png':'../assets/shohojatri-logo.png'} alt={lang==='en'?'Shohojatri':'সহযাত্রী'} style={{width:230,display:'block'}}/>
       <p style={{margin:0,font:'600 22px/1.55 var(--font-display)',color:'var(--sj-navy)',textWrap:'balance'}}>{t.promise}</p>
     </div>
     <div style={{padding:'12px 20px 28px',display:'flex',flexDirection:'column',gap:8}}>

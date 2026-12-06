@@ -1,6 +1,6 @@
 (()=>{
 const {Button,IconButton,Icon,Chip,Avatar,LanguageToggle,Sidebar,RoleBadge,StateView,SourceChip}=window.ShohojatriDesignSystem_1ff839;
-const LOGO_EN='assets/shohojatri-wordmark-en.png';
+const LOGO_EN='../assets/shohojatri-wordmark-en.png';
 function RoleDesk({role,l,value,crumb,children}){const t=role==='teacher';const i=ix(l);
   return <div className="cm-desk tp-desk" lang={l}>
     <Sidebar lang={l} value={value} header={<img src={l==='en'?LOGO_EN:LOGO} alt={tt(l,'সহযাত্রী','Shohojatri')} style={{height:42,display:'block'}}/>}

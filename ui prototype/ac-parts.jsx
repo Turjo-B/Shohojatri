@@ -1,8 +1,8 @@
 (()=>{
 const {Button,IconButton,Icon,Chip,Avatar,Sheet,SourceChip,ChatBubble,SuggestionCard,RoleBadge,LanguageToggle}=window.ShohojatriDesignSystem_1ff839;
 const tr=lang=>(b,e)=>lang==='en'?e:b;
-const MARK='assets/shohojatri-mark.png';
-const WM=lang=>lang==='en'?'assets/shohojatri-wordmark-en.png':'assets/shohojatri-wordmark-bn.png';
+const MARK='../assets/shohojatri-mark.png';
+const WM=lang=>lang==='en'?'../assets/shohojatri-wordmark-en.png':'../assets/shohojatri-wordmark-bn.png';
 function APhone({lang,tall,children}){return <div lang={lang} className={'ac-phone'+(tall?' tall':'')}><div className="ac-sbar"><span>{lang==='en'?'9:41':'৯:৪১'}</span><span><Icon name="signal" size={16}/><Icon name="wifi" size={16}/><Icon name="battery-full" size={16}/></span></div>{children}</div>;}
 function AHead({lang,role='parent',right}){const t=tr(lang);
   const sub=role==='teacher'?<span className="ac-scope"><Icon name="school" size={13}/>{t('আপনার অ্যাক্সেস: শিক্ষা','Your access: education')}</span>:role==='specialist'?<span className="ac-scope leaf"><Icon name="stethoscope" size={13}/>{t('আপনার অ্যাক্সেস: ক্লিনিক্যাল','Your access: clinical')}</span>:<span>{t('রাফির রেকর্ড থেকে উত্তর দেয়','Answers from Rafi’s records')}</span>;

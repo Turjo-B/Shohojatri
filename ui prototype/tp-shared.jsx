@@ -202,7 +202,7 @@ function LoadingM({role,l}){return <Phone><StatusBar/><TpHead l={l} title={tt(l,
   <div className="tp-thinking" style={{justifyContent:'center'}}><Dots/>{tt(l,'প্রোফাইল খোলা হচ্ছে…','Opening profile…')}</div>
 </div></Phone>;}
 function EmptyM({role,l}){const t=R(role);return <Phone><StatusBar/>
-  <div className="cm-top"><img src={l==='en'?'assets/shohojatri-wordmark-en.png':LOGO} alt={tt(l,'সহযাত্রী','Shohojatri')} style={{height:34}}/><div style={{flex:1}}></div><LanguageToggle value={l}/></div>
+  <div className="cm-top"><img src={l==='en'?'../assets/shohojatri-wordmark-en.png':LOGO} alt={tt(l,'সহযাত্রী','Shohojatri')} style={{height:34}}/><div style={{flex:1}}></div><LanguageToggle value={l}/></div>
   <div className="cm-body">
     <StateView lang={l} kind="empty" icon={t?'school':'stethoscope'} title={t?tt(l,'এখনো কোনো শিশু যুক্ত হয়নি','No children yet'):tt(l,'এখনো কোনো রোগী যুক্ত হয়নি','No patients yet')} message={tt(l,'অভিভাবকের কাছ থেকে শিশুর আইডি (যেমন SJ-7K3QX) নিন — আইডিটা তাঁর অ্যাপের কেয়ার টিম পাতায় আছে। নিচে আইডি দিয়ে অনুরোধ পাঠান; অভিভাবক অনুমোদন দিলেই শিশুটি এখানে আসবে।','Ask the parent for the Child ID (e.g. SJ-7K3QX) — it’s on the Care team page of their app. Send a request below; the child appears here once the parent approves.')}/>
     <ReqSection l={l} role={role}/>

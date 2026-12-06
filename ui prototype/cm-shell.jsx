@@ -1,6 +1,6 @@
 (()=>{
 const {Icon,IconButton,BottomNav,Sidebar,Avatar,LanguageToggle,Tabs,Button,Stepper}=window.ShohojatriDesignSystem_1ff839;
-const LOGO='assets/shohojatri-wordmark-bn.png';
+const LOGO='../assets/shohojatri-wordmark-bn.png';
 function Sw({on=false,label}){const [v,setV]=React.useState(on);return <button type="button" role="switch" aria-checked={v} aria-label={label} className={'cm-sw'+(v?' on':'')} onClick={()=>setV(!v)}></button>;}
 const FACES=[['frown','খুব কঠিন'],['annoyed','কঠিন'],['meh','মোটামুটি'],['smile','ভালো'],['laugh','খুব ভালো']];
 function Faces({value}){const [v,setV]=React.useState(value);return <div className="cm-faces" role="radiogroup" aria-label="কেমন গেল">{FACES.map(([ic,l],i)=><button key={i} type="button" role="radio" aria-checked={v===i+1} className={'cm-face'+(v===i+1?' on':'')} onClick={()=>setV(i+1)}><Icon name={ic} size={28}/><span>{l}</span></button>)}</div>;}

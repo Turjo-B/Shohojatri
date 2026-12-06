@@ -4,14 +4,14 @@ const {Button,IconButton,TextField,ChoiceCard,ChoiceGroup,LanguageToggle,Card,Ic
 const NAV=[{id:'home',label:'হোম',icon:'house'},{id:'scr',label:'স্ক্রিনিং',icon:'clipboard-list'},{id:'comp',label:'সহযাত্রী',icon:'heart-handshake'},{id:'me',label:'প্রোফাইল',icon:'user'}];
 function HomeTop(){return <><StatusBar/>
   <header style={{flex:'none',display:'flex',alignItems:'center',justifyContent:'space-between',padding:'0 16px 4px',minHeight:52}}>
-    <img src="assets/shohojatri-wordmark-bn.png" alt="সহযাত্রী" style={{height:30,display:'block',marginLeft:4}}/>
+    <img src="../assets/shohojatri-wordmark-bn.png" alt="সহযাত্রী" style={{height:30,display:'block',marginLeft:4}}/>
     <LanguageToggle value="bn"/>
   </header></>;}
 function Greeting(){return <div style={{marginBottom:12}}><h1 style={{font:'700 24px/1.45 var(--font-display)',margin:0,color:'var(--text-1)'}}>শুভ সকাল, ফারহানা</h1><p style={{margin:0,color:'var(--text-2)'}}>আজ রাফির জন্য কী দিয়ে শুরু করবেন?</p></div>;}
 function SecHead({icon,tone,title,sub}){return <div style={{display:'flex',alignItems:'center',gap:10,margin:'0 0 10px'}}><Tile icon={icon} tone={tone} size={36}/><div style={{lineHeight:1.3}}><div style={{font:'700 19px/1.4 var(--font-display)',color:'var(--text-1)'}}>{title}</div><div style={{fontSize:14,color:'var(--text-2)'}}>{sub}</div></div></div>;}
 function ScreenHero({compact}){
   return <div className="sf-hero">
-    <img src="assets/shohojatri-mark.png" alt="" style={{position:'absolute',right:14,top:14,width:compact?48:60,opacity:.95}}/>
+    <img src="../assets/shohojatri-mark.png" alt="" style={{position:'absolute',right:14,top:14,width:compact?48:60,opacity:.95}}/>
     <div style={{font:'700 21px/1.45 var(--font-display)',color:'var(--sj-navy)',paddingRight:64}}>স্ক্রিনিং শুরু করুন</div>
     <p style={{margin:'2px 0 10px',fontSize:15,lineHeight:1.6,color:'var(--text-1)',paddingRight:compact?52:64}}>কিছু প্রশ্ন আর ছোট গেমে রাফির বিকাশের একটা ছবি পাবেন। এটি রোগনির্ণয় নয় — সময় লাগে প্রায় ১৫ মিনিট।</p>
     <Button icon="play" iconRight="arrow-right">শুরু করুন</Button>

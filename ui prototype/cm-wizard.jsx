@@ -66,7 +66,7 @@ function W4qr(){return <Phone><StatusBar/><MHead title="প্রোফাইল
     <div style={{display:'flex',flexDirection:'column',alignItems:'center',gap:12,padding:'4px 0'}}><div className="rs-qrwrap"><QR size={196} seed={23}/></div><span className="cm-id-code" style={{fontSize:26}}>SJ-7K3QX</span><span style={{textAlign:'center',fontSize:15}}>নাসরিন আপা বা ডা. তানভীর তাঁদের সহযাত্রী অ্যাপ থেকে স্ক্যান করবেন। আপনি অনুমোদন না দেওয়া পর্যন্ত কিছুই দেখা যাবে না।</span></div>
   </Sheet></Phone>;}
 function W5(){return <Phone bg="var(--sj-gradient-journey)"><StatusBar light/><div className="cm-brand">
-  <span className="cm-markwrap"><img src="assets/shohojatri-mark.png" alt="" style={{width:84}}/></span>
+  <span className="cm-markwrap"><img src="../assets/shohojatri-mark.png" alt="" style={{width:84}}/></span>
   <h1>রাফির প্রোফাইল তৈরি হয়েছে</h1><p>এখন থেকে আমরা একসাথে রাফির ছোট ছোট অগ্রগতি লিখে রাখব।</p>
   <div className="cm-donelist"><div><Icon name="circle-check" size={20}/>শিশুর তথ্য ও রোগনির্ণয়</div><div><Icon name="circle-check" size={20}/>বৈশিষ্ট্য — ১০টির মধ্যে ৯টি অংশ</div><div><Icon name="circle-check" size={20}/>চাইল্ড আইডি SJ-7K3QX</div><div style={{color:'var(--text-2)'}}><Icon name="clock" size={20} color="var(--sj-ink-amber)"/>নাসরিন আপার অনুমোদন বাকি</div></div>
 </div><div className="cm-foot" style={{background:'none'}}><Button block size="lg" variant="secondary" iconRight="arrow-right">রাফির হোম দেখুন</Button><button className="sf-link" style={{color:'#fff',alignSelf:'center'}}>প্রথম লগ লিখুন</button></div></Phone>;}

@@ -36,7 +36,7 @@ function ShareRevoked(){return <Phone><Behind/>
 
 function ResultsChat(){return <Phone>
   <StatusBar/>
-  <header className="rs-chathead"><IconButton icon="arrow-left" label="ফিরে যান"/><img src="assets/shohojatri-mark.png" alt="" width="36" height="36"/><div style={{flex:1}}><b>ফলাফল নিয়ে প্রশ্ন</b><span>রাফির ১৫ অক্টোবরের রিপোর্ট</span></div><IconButton icon="more-vertical" label="আরও"/></header>
+  <header className="rs-chathead"><IconButton icon="arrow-left" label="ফিরে যান"/><img src="../assets/shohojatri-mark.png" alt="" width="36" height="36"/><div style={{flex:1}}><b>ফলাফল নিয়ে প্রশ্ন</b><span>রাফির ১৫ অক্টোবরের রিপোর্ট</span></div><IconButton icon="more-vertical" label="আরও"/></header>
   <div className="rs-banner"><Icon name="info" size={18}/><span>আমি রিপোর্ট বুঝতে সাহায্য করি — এটি রোগনির্ণয় নয়। চিকিৎসার সিদ্ধান্ত ডাক্তারের সাথে নিন।</span></div>
   <div className="rs-thread">
     <ChatBubble from="user" lang="bn" time="৯:৪৩">৫২ মানে কি রাফির অটিজম আছে?</ChatBubble>
@@ -73,7 +73,7 @@ function LocationOff(){return <Phone>
 </Phone>;}
 
 function SpecialistsDesktop(){return <div lang="bn" className="rs-desk">
-  <header className="rs-dtop"><img src="assets/shohojatri-wordmark-bn.png" alt="সহযাত্রী" height="36"/><nav className="rs-crumb"><span>রাফির ফলাফল</span><Icon name="chevron-right" size={16}/><b>কাছের বিশেষজ্ঞ</b></nav><LanguageToggle value="bn"/></header>
+  <header className="rs-dtop"><img src="../assets/shohojatri-wordmark-bn.png" alt="সহযাত্রী" height="36"/><nav className="rs-crumb"><span>রাফির ফলাফল</span><Icon name="chevron-right" size={16}/><b>কাছের বিশেষজ্ঞ</b></nav><LanguageToggle value="bn"/></header>
   <div className="rs-dbody">
     <aside className="rs-dlist">
       <div><h1 className="sf-title" style={{margin:0}}>কাছের বিশেষজ্ঞ</h1><div className="rs-loc" style={{padding:'4px 0 0'}}><Icon name="navigation" size={16}/><span>মিরপুর, ঢাকা · ৫ কিমির মধ্যে · ১২টি পাওয়া গেছে</span><button className="sf-link">বদলান</button></div></div>
