@@ -1,6 +1,6 @@
 # সহযাত্রী · Shohojatri — UI prototype
 
-A clickable UI mockup of Shohojatri, a Bangla-first web app that supports families from a child's first developmental concern through long-term support. Everything here is static HTML: there is no backend, no login and no real data. All names and records are sample data.
+A clickable UI mockup of Shohojatri, an app that supports families from a child's first developmental concern through long-term support. 
 
 ## What's inside
 
